@@ -1,0 +1,5 @@
+import "util/math.flx"
+
+print(max(3, 9))
+xs = [4, 8, 15]
+print(xs[1])

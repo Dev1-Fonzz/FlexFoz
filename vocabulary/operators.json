@@ -1,0 +1,116 @@
+[
+  {
+    "name": "+",
+    "desc": "Add numbers or join text.",
+    "precedence": 2,
+    "since": "0.8"
+  },
+  {
+    "name": "-",
+    "desc": "Subtract, or negate when unary.",
+    "precedence": 2,
+    "since": "0.8"
+  },
+  {
+    "name": "*",
+    "desc": "Multiply.",
+    "precedence": 3,
+    "since": "0.8"
+  },
+  {
+    "name": "/",
+    "desc": "Divide. Dividing by zero stops the program.",
+    "precedence": 3,
+    "since": "0.8"
+  },
+  {
+    "name": "%",
+    "desc": "Remainder.",
+    "precedence": 3,
+    "since": "0.8"
+  },
+  {
+    "name": "==",
+    "desc": "Equal.",
+    "precedence": 1,
+    "since": "0.8"
+  },
+  {
+    "name": "!=",
+    "desc": "Not equal.",
+    "precedence": 1,
+    "since": "0.8"
+  },
+  {
+    "name": "<",
+    "desc": "Less than.",
+    "precedence": 1,
+    "since": "0.8"
+  },
+  {
+    "name": "<=",
+    "desc": "Less than or equal.",
+    "precedence": 1,
+    "since": "0.8"
+  },
+  {
+    "name": ">",
+    "desc": "Greater than.",
+    "precedence": 1,
+    "since": "0.8"
+  },
+  {
+    "name": ">=",
+    "desc": "Greater than or equal.",
+    "precedence": 1,
+    "since": "0.8"
+  },
+  {
+    "name": "=",
+    "desc": "Assign. The first value fixes the type.",
+    "precedence": 0,
+    "since": "0.8"
+  },
+  {
+    "name": "+=",
+    "desc": "Add to a variable (also joins text).",
+    "precedence": 0,
+    "since": "1.0"
+  },
+  {
+    "name": "-=",
+    "desc": "Subtract from a variable.",
+    "precedence": 0,
+    "since": "1.0"
+  },
+  {
+    "name": "*=",
+    "desc": "Multiply a variable.",
+    "precedence": 0,
+    "since": "1.0"
+  },
+  {
+    "name": "/=",
+    "desc": "Divide a variable.",
+    "precedence": 0,
+    "since": "1.0"
+  },
+  {
+    "name": "%=",
+    "desc": "Remainder into a variable.",
+    "precedence": 0,
+    "since": "1.0"
+  },
+  {
+    "name": "++",
+    "desc": "Add 1 to a variable (statement).",
+    "precedence": 0,
+    "since": "1.0"
+  },
+  {
+    "name": "--",
+    "desc": "Subtract 1 from a variable (statement).",
+    "precedence": 0,
+    "since": "1.0"
+  }
+]

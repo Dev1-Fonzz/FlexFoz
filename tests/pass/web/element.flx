@@ -1,0 +1,3 @@
+div(class: "card")
+    h2("A & B")
+    p(6 * 7)

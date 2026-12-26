@@ -1,0 +1,37 @@
+{
+  "scopeName": "source.flx",
+  "patterns": [
+    {
+      "name": "comment.line.flx",
+      "match": "#.*$"
+    },
+    {
+      "name": "string.quoted.double.flx",
+      "match": "\"(\\\\.|[^\"\\\\])*\""
+    },
+    {
+      "name": "string.quoted.single.flx",
+      "match": "'(\\\\.|[^'\\\\])*'"
+    },
+    {
+      "name": "keyword.control.flx",
+      "match": "\\b(fn|return|if|else|while|page|style|for|in|and|or|not|list|push|import|const|break|continue|write|record)\\b"
+    },
+    {
+      "name": "storage.type.flx",
+      "match": "\\b(number|text|bool)\\b"
+    },
+    {
+      "name": "constant.language.flx",
+      "match": "\\b(true|false)\\b"
+    },
+    {
+      "name": "support.function.flx",
+      "match": "\\b(print|to_text|to_number|len|sqrt|floor|abs|round|ceil|max|min|sum|range|upper|lower|trim|contains|split|join)\\b"
+    },
+    {
+      "name": "constant.numeric.flx",
+      "match": "\\b\\d+(\\.\\d+)?\\b"
+    }
+  ]
+}

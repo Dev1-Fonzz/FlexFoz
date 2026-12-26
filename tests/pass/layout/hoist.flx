@@ -1,0 +1,5 @@
+print(twice(4))
+fn twice(n: number): number
+    return add(n, n)
+fn add(a: number, b: number): number
+    return a + b

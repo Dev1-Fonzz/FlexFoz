@@ -1,0 +1,72 @@
+{
+  "name": "flexfoz",
+  "displayName": "FlexFoz",
+  "description": "Sokongan bahasa FlexFoz (.flx): warna sintaks, jalankan dan semak.",
+  "version": "0.1.0",
+  "publisher": "flexfoz",
+  "license": "Apache-2.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onLanguage:flexfoz"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false,
+      "description": "Menjalankan program memerlukan workspace dipercayai."
+    }
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "flexfoz",
+        "aliases": [
+          "FlexFoz"
+        ],
+        "extensions": [
+          ".flx"
+        ],
+        "configuration": "./language.json",
+        "icon": {
+          "light": "./icons/flx-file.svg",
+          "dark": "./icons/flx-file.svg"
+        }
+      }
+    ],
+    "grammars": [
+      {
+        "language": "flexfoz",
+        "scopeName": "source.flx",
+        "path": "./syntaxes/flx.json"
+      }
+    ],
+    "commands": [
+      {
+        "command": "flexfoz.run",
+        "title": "FlexFoz: Jalankan Fail"
+      }
+    ],
+    "menus": {
+      "editor/title/run": [
+        {
+          "command": "flexfoz.run",
+          "when": "editorLangId == flexfoz"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "FlexFoz",
+      "properties": {
+        "flexfoz.path": {
+          "type": "string",
+          "default": "flexfoz",
+          "scope": "machine",
+          "description": "Laluan ke binari flexfoz."
+        }
+      }
+    }
+  },
+  "icon": "icons/logo.png"
+}

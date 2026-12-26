@@ -1,0 +1,11 @@
+build/
+__pycache__/
+*.py[cod]
+*.fzb
+.venv/
+dist/
+*.egg-info/
+.idea/
+.vscode/
+.DS_Store
+target/

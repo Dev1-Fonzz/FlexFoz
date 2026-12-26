@@ -1,0 +1,93 @@
+[
+  {
+    "name": "padding",
+    "css": "padding",
+    "value": "size",
+    "desc": "Inner space.",
+    "since": "1.0"
+  },
+  {
+    "name": "margin",
+    "css": "margin",
+    "value": "size",
+    "desc": "Outer space.",
+    "since": "1.0"
+  },
+  {
+    "name": "gap",
+    "css": "gap",
+    "value": "size",
+    "desc": "Space between children.",
+    "since": "1.0"
+  },
+  {
+    "name": "width",
+    "css": "width",
+    "value": "size",
+    "desc": "Width.",
+    "since": "1.0"
+  },
+  {
+    "name": "height",
+    "css": "height",
+    "value": "size",
+    "desc": "Height.",
+    "since": "1.0"
+  },
+  {
+    "name": "border",
+    "css": "border",
+    "value": "size",
+    "desc": "Border, e.g. border 1 solid #333.",
+    "since": "1.0"
+  },
+  {
+    "name": "round",
+    "css": "border-radius",
+    "value": "size",
+    "desc": "Rounded corners.",
+    "since": "1.0"
+  },
+  {
+    "name": "size",
+    "css": "font-size",
+    "value": "size",
+    "desc": "Text size.",
+    "since": "1.0"
+  },
+  {
+    "name": "back",
+    "css": "background",
+    "value": "raw",
+    "desc": "Background color.",
+    "since": "1.0"
+  },
+  {
+    "name": "text",
+    "css": "color",
+    "value": "raw",
+    "desc": "Text color.",
+    "since": "1.0"
+  },
+  {
+    "name": "bold",
+    "css": "font-weight:bold",
+    "value": "none",
+    "desc": "Bold text.",
+    "since": "1.0"
+  },
+  {
+    "name": "center",
+    "css": "text-align:center",
+    "value": "none",
+    "desc": "Center text.",
+    "since": "1.0"
+  },
+  {
+    "name": "row",
+    "css": "display:flex",
+    "value": "none",
+    "desc": "Lay children out in a row.",
+    "since": "1.0"
+  }
+]

@@ -1,0 +1,15 @@
+[package]
+name = "flexfoz"
+version = "1.0.0-rc.8"
+edition = "2021"
+license = "Apache-2.0"
+
+[lib]
+name = "flexfoz_core"
+crate-type = ["rlib", "cdylib"]
+
+[profile.release]
+lto = true
+strip = true
+panic = "abort"
+overflow-checks = true

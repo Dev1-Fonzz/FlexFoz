@@ -1,0 +1,22 @@
+record Product
+    name: text
+    price: number
+    stock: number
+
+fn row(p: Product)
+    tr
+        td p.name
+        td p.price
+        td p.stock
+
+items = [Product("Laptop", 5500, 15), Product("Mouse", 80, 40)]
+items[1].stock -= 5
+
+page "Inventory"
+    table
+        tr
+            th "Name"
+            th "Price"
+            th "Stock"
+        for p in items
+            row(p)

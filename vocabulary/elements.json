@@ -1,0 +1,236 @@
+[
+  {
+    "name": "html",
+    "desc": "Document root",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "head",
+    "desc": "Document metadata",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "body",
+    "desc": "Page content",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "title",
+    "desc": "Page title",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "meta",
+    "desc": "Metadata, no content",
+    "kind": "void",
+    "since": "0.9"
+  },
+  {
+    "name": "style",
+    "desc": "CSS text, literal only",
+    "kind": "raw",
+    "since": "0.9"
+  },
+  {
+    "name": "script",
+    "desc": "JavaScript text, literal only",
+    "kind": "raw",
+    "since": "0.9"
+  },
+  {
+    "name": "header",
+    "desc": "Page or section header",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "footer",
+    "desc": "Page or section footer",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "main",
+    "desc": "Main content",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "section",
+    "desc": "Section",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "nav",
+    "desc": "Navigation",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "aside",
+    "desc": "Side content",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "div",
+    "desc": "Generic block",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "span",
+    "desc": "Generic inline",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "h1",
+    "desc": "Heading level 1",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "h2",
+    "desc": "Heading level 2",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "h3",
+    "desc": "Heading level 3",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "p",
+    "desc": "Paragraph",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "a",
+    "desc": "Link",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "b",
+    "desc": "Bold text",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "ul",
+    "desc": "Bulleted list",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "ol",
+    "desc": "Numbered list",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "li",
+    "desc": "List item",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "table",
+    "desc": "Table",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "thead",
+    "desc": "Table head",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "tbody",
+    "desc": "Table body",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "tr",
+    "desc": "Table row",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "th",
+    "desc": "Header cell",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "td",
+    "desc": "Cell",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "button",
+    "desc": "Button",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "label",
+    "desc": "Form label",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "input",
+    "desc": "Input field, no content",
+    "kind": "void",
+    "since": "0.9"
+  },
+  {
+    "name": "br",
+    "desc": "Line break, no content",
+    "kind": "void",
+    "since": "0.9"
+  },
+  {
+    "name": "hr",
+    "desc": "Divider, no content",
+    "kind": "void",
+    "since": "0.9"
+  },
+  {
+    "name": "form",
+    "desc": "Form",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "select",
+    "desc": "Dropdown",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "option",
+    "desc": "Dropdown option",
+    "kind": "container",
+    "since": "0.9"
+  },
+  {
+    "name": "img",
+    "desc": "Image, no content",
+    "kind": "void",
+    "since": "0.9"
+  }
+]

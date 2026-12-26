@@ -1,0 +1,6 @@
+s = "x"
+for i in 1..16
+    s += s
+xs = list text
+for i in 1..100000
+    push(xs, s)

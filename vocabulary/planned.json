@@ -1,0 +1,42 @@
+[
+  {
+    "name": "export",
+    "desc": "Share a name with other files.",
+    "status": "planned"
+  },
+  {
+    "name": "try",
+    "desc": "Handle an error.",
+    "status": "planned"
+  },
+  {
+    "name": "catch",
+    "desc": "Handle an error.",
+    "status": "planned"
+  },
+  {
+    "name": "ask",
+    "desc": "Read a value typed by the user.",
+    "status": "planned"
+  },
+  {
+    "name": "file",
+    "desc": "Read and write files with permission.",
+    "status": "planned"
+  },
+  {
+    "name": "http",
+    "desc": "Network access with permission.",
+    "status": "planned"
+  },
+  {
+    "name": "on",
+    "desc": "Respond to a click or event in a page.",
+    "status": "planned"
+  },
+  {
+    "name": "map",
+    "desc": "Look up values by key.",
+    "status": "planned"
+  }
+]

@@ -1,0 +1,63 @@
+# FlexFoz (.flx) reference for AI tools (1.0.0-rc.1)
+
+Write ONLY what is listed here. Blocks are defined by indentation (4 spaces, no tabs). No braces, no semicolons.
+Not available: maps, try/catch, ask, files, network.
+
+## Script
+    # comment
+    name = "Ali"                       # types are fixed by the first value: number, text, bool
+    fn total(price: number, qty: number): number
+        return price * qty
+    if total(5, 3) > 10
+        print("big")
+    else
+        print("small")
+    while i < 3
+        i = i + 1
+    for n in 1..5                      # inclusive range; n only exists inside the loop
+        print(to_text(n) + "!")
+    if n > 1 and not done or ready     # and, or, not
+    xs = [3, 1, 2]                     # list of number; also list text, list bool. Empty: names = list text
+    push(xs, 10)
+    xs[0] = 5
+    for x in xs                        # loop over a list
+        print(x)
+    import "util/math.flx"             # command line only; top of the main file; imported files may hold only fn and style
+    const TAX = 0.06                   # top-level constant; functions can read constants but not other variables
+    print("Total:", total, "{name}")  # several values joined by a space; {name} inserts a variable; write() has no new line
+    i += 1                             # also -= *= /= %= and i++ i--
+    break / continue                   # inside while and for
+    Functions may be called before they are defined.
+    style card: padding 16, bold       # one-line style form is also allowed
+    record Product                     # fields hold number, text or bool; declare at top level
+        name: text
+        price: number
+    p = Product("Pen", 2.5)            # create; read p.name; write p.price = 3 or p.price *= 2
+    items = list Product               # lists of records work: push(items, p); items[0].price = 1; for x in items
+Built-in (shadowable by your own functions): abs round ceil max min sum range upper lower trim contains split join
+Built-in: to_text(x) to_number(s) len(s) sqrt(x) floor(x)
+Operators: + - * / %  == != < <= > >=  (one comparison per expression). `+` joins text. Literals: true, false, """multi-line""".
+
+## Web page
+    style
+        card: padding 16, round 12, back #111a2e, text white     # properties: padding margin gap width height border round size back text bold center row
+    fn item(label: text)               # a function without a return type is a component
+        li label
+    page "Title"
+        card                           # a style name becomes <div class="card">
+            h1.big "Hello"             # tag.class content
+            a "Open", href: "https://example.com"     # attributes after the content, separated by commas
+            ul
+                item("One")
+Text and numbers inside elements are escaped automatically. `href`, `src` and `on...` accept only string literals.
+Check code: `flexfoz check file.flx`. Files starting with `_ <` use the legacy syntax.
+
+# --- generated: python3 tools/vocab.py generate ---
+Keywords: fn return if else while print true false page style for in and or not list push import const break continue write record
+Types: number text bool
+Built-in functions: to_text to_number len sqrt floor abs round ceil max min sum range upper lower trim contains split join
+Operators: + - * / % == != < <= > >= = += -= *= /= %= ++ --
+Elements: html head body title meta style script header footer main section nav aside div span h1 h2 h3 p a b ul ol li table thead tbody tr th td button label input br hr form select option img
+Style properties: padding margin gap width height border round size back text bold center row
+Planned, NOT supported yet: export try catch ask file http on map
+# --- end generated ---

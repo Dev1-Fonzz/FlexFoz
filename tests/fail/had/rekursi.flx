@@ -1,0 +1,3 @@
+fn r(): number
+    return r()
+print(r())

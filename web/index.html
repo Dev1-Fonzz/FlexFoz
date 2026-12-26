@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="ms"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'">
+<title>FlexFoz Studio</title>
+<meta name="description" content="Editor projek FlexFoz (.flx) dengan enjin terbina.">
+<meta property="og:title" content="FlexFoz Studio">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="stylesheet" href="app.css">
+</head><body>
+<header><span id="ver"></span><img src="icon.svg" alt="FlexFoz" width="30" height="30"><select id="files" aria-label="Fail"></select><button id="new">Baharu</button><button id="del">Padam</button><label class="btn">Buka<input id="open" type="file" hidden></label><button id="wrap">Wrap</button><button id="save">Eksport</button><button id="run" disabled>Jalankan</button></header>
+<main><pre id="gutter" aria-hidden="true"></pre><div id="edit"><pre id="hl" aria-hidden="true"></pre><textarea id="code" wrap="off" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Kod"></textarea></div></main>
+<nav id="hints" hidden></nav><nav id="keys"></nav>
+<section><button id="tabOut">Output</button><button id="tabWeb">Pratonton web</button><pre id="out" aria-live="polite"></pre><iframe id="web" sandbox="" title="Pratonton" hidden></iframe></section>
+<script src="vocab.js"></script><script src="app.js"></script>
+</body></html>

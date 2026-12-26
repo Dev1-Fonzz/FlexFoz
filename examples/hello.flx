@@ -1,0 +1,4 @@
+# Hello, FlexFoz
+name = "FlexFoz"
+print("Hello " + name)
+print(40 + 2)

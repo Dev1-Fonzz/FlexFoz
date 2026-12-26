@@ -1,0 +1,6 @@
+xs = [3, 9, 4]
+print(sum(xs), max(3, 9), min(3, 9), abs(-2), round(2.5), ceil(1.2))
+print(upper("ab"), lower("CD"), trim("  x "), contains("flex", "le"))
+parts = split("a,b,c", ",")
+print(len(parts), join(parts, "-"))
+print(range(1, 4))

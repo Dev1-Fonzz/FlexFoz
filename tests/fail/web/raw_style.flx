@@ -1,0 +1,2 @@
+x = "red"
+style(x)
