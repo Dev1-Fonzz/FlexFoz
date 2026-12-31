@@ -1,0 +1,5 @@
+style card: padding 16, bold
+
+page "S"
+    card
+        p "x"

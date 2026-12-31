@@ -1,0 +1,5 @@
+fn p(a: text, b: bool): text
+    if b
+        return a
+    return ""
+print(p("ya", true))

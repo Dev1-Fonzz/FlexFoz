@@ -1,0 +1,15 @@
+# Records and lists
+record Product
+    name: text
+    price: number
+    stock: number
+
+items = [Product("Pen", 2, 10), Product("Book", 15, 3)]
+push(items, Product("Bag", 40, 5))
+items[0].stock -= 1
+
+total = 0
+for p in items
+    total += p.price * p.stock
+    print(p.name, p.stock)
+print("Stock value:", total)

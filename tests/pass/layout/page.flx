@@ -1,0 +1,6 @@
+style
+    box: padding 8, bold
+
+page "T"
+    box
+        h1 "Hi"

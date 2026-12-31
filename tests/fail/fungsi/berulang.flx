@@ -1,0 +1,4 @@
+fn f(): number
+    return 1
+fn f(): number
+    return 2

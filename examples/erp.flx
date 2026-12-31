@@ -1,0 +1,32 @@
+style
+    body: back #0b1220, text #e6edf3
+    card: padding 14, round 12, back #111a2e
+    grid: row, gap 12
+
+fn kpi(label: text, value: number)
+    card
+        p label
+        h2 value
+
+fn staff(name: text, role: text, gross: number, cut: number)
+    tr
+        td name
+        td role
+        td gross
+        td cut
+        td gross - cut
+
+page "NEXUS ERP"
+    h1 "NEXUS ERP"
+    grid
+        kpi("Gross salary (RM)", 7800 + 6700)
+        kpi("Net salary (RM)", 7016 + 6129)
+    table
+        tr
+            th "Name"
+            th "Role"
+            th "Gross"
+            th "Deduction"
+            th "Net"
+        staff("Ahmad Bin Ali", "Senior Manager", 7800, 784)
+        staff("Siti Nurhaliza", "Marketing Executive", 6700, 571)

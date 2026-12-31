@@ -1,0 +1,4 @@
+record R
+    a: number
+x = R(1)
+print(x.b)

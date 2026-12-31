@@ -1,0 +1,9 @@
+target/
+dist/
+_site/
+site-out/
+__pycache__/
+*.py[cod]
+*.vsix
+.idea/
+.DS_Store

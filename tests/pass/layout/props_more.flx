@@ -1,0 +1,5 @@
+style
+    box: max-width 600, font system-ui, line 1.6, wrap, align center, shadow 0 4 12 #00000022, deco none, scroll
+page "P"
+    box
+        p "x"

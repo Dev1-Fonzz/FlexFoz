@@ -1,0 +1,7 @@
+fn side(): bool
+    print("called")
+    return true
+
+if false and side()
+    print("no")
+print("done")

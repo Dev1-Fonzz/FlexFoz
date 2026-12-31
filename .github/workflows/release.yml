@@ -1,0 +1,62 @@
+name: Release
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  binaries:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            file: flexfoz-linux-x86_64
+            path: target/release/flexfoz
+          - os: macos-latest
+            file: flexfoz-macos-arm64
+            path: target/release/flexfoz
+          - os: windows-latest
+            file: flexfoz-windows-x86_64.exe
+            path: target/release/flexfoz.exe
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo build --release
+      - run: cp ${{ matrix.path }} ${{ matrix.file }}
+        shell: bash
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bin-${{ matrix.file }}
+          path: ${{ matrix.file }}
+  bundle:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup target add wasm32-unknown-unknown
+      - run: cargo build --release
+      - run: cargo build --release --lib --target wasm32-unknown-unknown
+      - run: bash tools/site.sh target/release/flexfoz target/wasm32-unknown-unknown/release/flexfoz_core.wasm site-out "${GITHUB_REF_NAME}"
+      - run: cd site-out && zip -qr ../flexfoz-site.zip .
+      - run: cd vscode && npx --yes @vscode/vsce@3.2.1 package --allow-missing-repository -o ../flexfoz.vsix
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bundle
+          path: |
+            flexfoz-site.zip
+            flexfoz.vsix
+  publish:
+    needs: [binaries, bundle]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          flags=""
+          case "$GITHUB_REF_NAME" in *-*) flags="--prerelease";; esac
+          gh release create "$GITHUB_REF_NAME" out/* --repo "$GITHUB_REPOSITORY" --title "FlexFoz $GITHUB_REF_NAME" --generate-notes $flags

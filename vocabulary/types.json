@@ -1,0 +1,29 @@
+[
+  {
+    "name": "number",
+    "desc": "64-bit floating point number.",
+    "ms": "Nombor titik terapung 64-bit.",
+    "syntax": "",
+    "example": "price = 12.5",
+    "since": "0.8",
+    "reserved": true
+  },
+  {
+    "name": "text",
+    "desc": "UTF-8 text, up to 64 KB.",
+    "ms": "Teks UTF-8, sehingga 64 KB.",
+    "syntax": "",
+    "example": "name = \"Ali\"",
+    "since": "0.8",
+    "reserved": true
+  },
+  {
+    "name": "bool",
+    "desc": "true or false.",
+    "ms": "Nilai logik.",
+    "syntax": "",
+    "example": "ok = true",
+    "since": "0.8",
+    "reserved": true
+  }
+]

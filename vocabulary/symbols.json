@@ -1,0 +1,42 @@
+[
+  {
+    "name": "#",
+    "desc": "Comment until end of line.",
+    "since": "1.0"
+  },
+  {
+    "name": "\"...\"",
+    "desc": "Text literal. Escapes: \\n \\t \\\\ \\\" \\'.",
+    "since": "0.8"
+  },
+  {
+    "name": "\"\"\"...\"\"\"",
+    "desc": "Multi-line text literal.",
+    "since": "0.9"
+  },
+  {
+    "name": ":",
+    "desc": "Type annotation (n: number) and attribute (class: \"x\").",
+    "since": "0.8"
+  },
+  {
+    "name": ".",
+    "desc": "Add a class to an element: p.big \"text\".",
+    "since": "1.0"
+  },
+  {
+    "name": ",",
+    "desc": "Separate parameters, arguments, attributes and style properties.",
+    "since": "0.8"
+  },
+  {
+    "name": "( )",
+    "desc": "Group an expression or call a function.",
+    "since": "0.8"
+  },
+  {
+    "name": "..",
+    "desc": "Range in for: 1..5 means 1, 2, 3, 4, 5.",
+    "since": "1.0"
+  }
+]

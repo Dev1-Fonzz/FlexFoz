@@ -1,0 +1,60 @@
+# The FlexFoz website, written in FlexFoz itself.
+sample = """style
+    card: padding 16, round 12, back #ffffff
+
+page "Hello"
+    card
+        h1 "Hello, world"
+        p "Built with FlexFoz."
+"""
+
+style
+    body: back #0b1020, text #e6edf3, font system-ui, line 1.6, margin 0
+    container: max-width 880, margin 0 auto, padding 24
+    hero: padding 40 0 16 0, align center
+    brand: size 44, bold, text #ffffff
+    tagline: size 20, text #9db1cc
+    btn: back #3b82f6, text #ffffff, round 8, padding 10 18, bold, deco none, margin 6
+    ghost: back #1e293b, text #e6edf3
+    cards: row, wrap, gap 12
+    card: back #111a2e, round 12, padding 18, border 1 solid #1e2d4a, width 250
+    muted: text #9db1cc, size 14
+    pre: back #0f172a, round 10, padding 16, border 1 solid #1e2d4a, size 14, scroll
+    h2: margin 32 0 12 0
+    a: text #7cb7ff
+
+page "FlexFoz", description: "FlexFoz turns readable, indented code into standard HTML and CSS. Free, open source and safe by design.", canonical: "https://dev1-fonzz.github.io/FlexFoz/", image: "https://dev1-fonzz.github.io/FlexFoz/social.png", icon: "logo.svg", theme: "#0b1020"
+    container
+        hero
+            img src: "logo.svg", alt: "FlexFoz logo", width: "96"
+            h1.brand "FlexFoz"
+            p.tagline "Readable code in. Standard HTML and CSS out."
+            p
+                a.btn "Open Studio", href: "studio/"
+                a.btn.ghost "Read the book", href: "book.txt"
+                a.btn.ghost "GitHub", href: "https://github.com/Dev1-Fonzz/FlexFoz"
+        h2 "Why FlexFoz"
+        cards
+            card
+                h3 "Readable"
+                p "Indentation instead of tags and braces. A whole page takes a few lines."
+            card
+                h3 "Standard output"
+                p "FlexFoz builds plain HTML and CSS, so any host can serve the result."
+            card
+                h3 "Safe by design"
+                p "Text is escaped, programs cannot touch files or the network, and limits stop runaway code."
+            card
+                h3 "Made for AI"
+                p "A short guide and a tested book help AI assistants write correct FlexFoz."
+        h2 "A page in FlexFoz"
+        pre sample
+        h2 "Start here"
+        ul
+            li
+                a "Open Studio in your browser", href: "studio/"
+            li
+                a "AI guide (llms.txt)", href: "llms.txt"
+            li
+                a "The FlexFoz book", href: "book.txt"
+        p.muted "FlexFoz 1.0 release candidate. Not independently audited: do not use it for sensitive data or critical systems."

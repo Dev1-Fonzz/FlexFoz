@@ -1,0 +1,13 @@
+xs = [3, 1, 2]
+push(xs, 10)
+xs[0] = 5
+total = 0
+for x in xs
+    total = total + x
+print(total)
+print(len(xs))
+print(xs)
+names = list text
+push(names, "a")
+push(names, "b")
+print(names[1] + to_text(len(names)))

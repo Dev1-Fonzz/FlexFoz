@@ -1,0 +1,7 @@
+name = "Ali"
+n = 3
+print("Hello", name, n)
+write("a")
+write("b")
+print()
+print("Total: {n} items for {name}")

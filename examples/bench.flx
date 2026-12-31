@@ -1,0 +1,5 @@
+# CPU benchmark: about 25 million VM steps
+total = 0
+for i in 1..1500000
+    total += i % 7
+print(total)

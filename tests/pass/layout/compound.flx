@@ -1,0 +1,13 @@
+i = 0
+total = 10
+while i < 5
+    i++
+    if i == 2
+        continue
+    if i == 5
+        break
+    total += i
+total *= 2
+msg = "a"
+msg += "b"
+print(total, msg)

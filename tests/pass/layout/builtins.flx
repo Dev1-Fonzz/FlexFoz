@@ -1,0 +1,4 @@
+print("n=" + to_text(6 * 7))
+print(len("flex"))
+print(sqrt(16) + floor(2.9))
+print(to_number("3.5") * 2)

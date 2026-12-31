@@ -1,0 +1,13 @@
+style
+    card: padding 16, round 12, back #111a2e, text white
+    big: size 24, bold
+
+fn item(label: text)
+    li label
+
+page "FlexFoz"
+    card
+        h1.big "FlexFoz"
+        ul
+            item("Static types")
+            item("Built-in resource limits")

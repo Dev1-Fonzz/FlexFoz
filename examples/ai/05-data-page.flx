@@ -1,0 +1,25 @@
+# A page generated from data
+record Product
+    name: text
+    price: number
+    stock: number
+
+const CURRENCY = "RM"
+
+fn row(p: Product)
+    tr
+        td p.name
+        td CURRENCY + " " + to_text(p.price)
+        td p.stock
+
+items = [Product("Laptop", 5500, 15), Product("Mouse", 80, 40)]
+
+page "Inventory"
+    h1 "Inventory"
+    table
+        tr
+            th "Name"
+            th "Price"
+            th "Stock"
+        for p in items
+            row(p)

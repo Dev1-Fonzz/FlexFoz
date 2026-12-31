@@ -1,0 +1,19 @@
+# Variables, conditions and loops
+name = "Ali"
+score = 72
+if score >= 80
+    print("{name}: A")
+else if score >= 60
+    print("{name}: B")
+else
+    print("{name}: C")
+
+total = 0
+for i in 1..5
+    total += i
+print("Sum of 1 to 5:", total)
+
+n = 0
+while n < 3
+    n++
+print("n is", n)

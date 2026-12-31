@@ -1,0 +1,279 @@
+[
+  {
+    "id": "00-principles",
+    "file": "book/00-principles.md",
+    "title": "Chapter 0: Principles",
+    "summary": "The nine laws every FlexFoz program obeys, and the way to think about a problem. Read this first.",
+    "keywords": [
+      "laws",
+      "model",
+      "types",
+      "scope",
+      "evaluation",
+      "copies",
+      "safety",
+      "errors"
+    ],
+    "words": 440
+  },
+  {
+    "id": "01-values-and-types",
+    "file": "book/01-values-and-types.md",
+    "title": "Chapter 1: Values and types",
+    "summary": "Numbers, text and bool; how a variable gets its type; converting between them.",
+    "keywords": [
+      "number",
+      "text",
+      "bool",
+      "variable",
+      "type",
+      "to_text",
+      "to_number",
+      "len",
+      "interpolation"
+    ],
+    "words": 261
+  },
+  {
+    "id": "02-expressions",
+    "file": "book/02-expressions.md",
+    "title": "Chapter 2: Expressions and operators",
+    "summary": "Precedence, comparisons, and/or/not with early stop, compound assignment.",
+    "keywords": [
+      "operator",
+      "precedence",
+      "comparison",
+      "and",
+      "or",
+      "not",
+      "+=",
+      "++"
+    ],
+    "words": 282
+  },
+  {
+    "id": "03-decisions",
+    "file": "book/03-decisions.md",
+    "title": "Chapter 3: Decisions",
+    "summary": "if, else if and else; combining conditions; returning early from functions.",
+    "keywords": [
+      "if",
+      "else",
+      "else if",
+      "condition",
+      "bool"
+    ],
+    "words": 302
+  },
+  {
+    "id": "04-loops",
+    "file": "book/04-loops.md",
+    "title": "Chapter 4: Loops",
+    "summary": "while, for over a range, for over a list, break and continue, nested loops.",
+    "keywords": [
+      "while",
+      "for",
+      "range",
+      "break",
+      "continue",
+      "loop",
+      "1..5"
+    ],
+    "words": 345
+  },
+  {
+    "id": "05-functions",
+    "file": "book/05-functions.md",
+    "title": "Chapter 5: Functions",
+    "summary": "Declaring functions, return types, components, constants, recursion and scope.",
+    "keywords": [
+      "fn",
+      "return",
+      "parameter",
+      "const",
+      "recursion",
+      "component",
+      "void",
+      "hoisting"
+    ],
+    "words": 400
+  },
+  {
+    "id": "06-lists",
+    "file": "book/06-lists.md",
+    "title": "Chapter 6: Lists",
+    "summary": "Creating, reading, changing and combining lists; sorting and searching patterns.",
+    "keywords": [
+      "list",
+      "push",
+      "index",
+      "len",
+      "sum",
+      "range",
+      "split",
+      "join",
+      "sort",
+      "for each"
+    ],
+    "words": 381
+  },
+  {
+    "id": "07-records",
+    "file": "book/07-records.md",
+    "title": "Chapter 7: Records",
+    "summary": "Grouping fields into a record, lists of records, updating fields, value semantics.",
+    "keywords": [
+      "record",
+      "field",
+      "constructor",
+      "list of records",
+      "struct",
+      "class"
+    ],
+    "words": 337
+  },
+  {
+    "id": "08-text",
+    "file": "book/08-text.md",
+    "title": "Chapter 8: Working with text",
+    "summary": "Joining, inserting values, cleaning, searching, splitting and multi-line text.",
+    "keywords": [
+      "text",
+      "string",
+      "upper",
+      "lower",
+      "trim",
+      "contains",
+      "split",
+      "join",
+      "interpolation",
+      "escape"
+    ],
+    "words": 280
+  },
+  {
+    "id": "09-pages",
+    "file": "book/09-pages.md",
+    "title": "Chapter 9: Pages and elements",
+    "summary": "Writing HTML with elements instead of tags: page, nesting, attributes, classes, escaping.",
+    "keywords": [
+      "page",
+      "element",
+      "html",
+      "attribute",
+      "class",
+      "href",
+      "escape",
+      "h1",
+      "ul",
+      "table"
+    ],
+    "words": 405
+  },
+  {
+    "id": "10-styles",
+    "file": "book/10-styles.md",
+    "title": "Chapter 10: Styles",
+    "summary": "The style block, selectors, the 21 properties, Malay aliases, and how styles become CSS.",
+    "keywords": [
+      "style",
+      "css",
+      "padding",
+      "margin",
+      "back",
+      "text",
+      "round",
+      "size",
+      "class",
+      "selector",
+      "color"
+    ],
+    "words": 395
+  },
+  {
+    "id": "11-data-pages",
+    "file": "book/11-data-pages.md",
+    "title": "Chapter 11: Pages from data",
+    "summary": "Components, loops that write elements, tables and dashboards built from records and lists.",
+    "keywords": [
+      "component",
+      "table",
+      "loop",
+      "dashboard",
+      "record",
+      "data",
+      "page",
+      "kpi"
+    ],
+    "words": 357
+  },
+  {
+    "id": "12-projects-and-tools",
+    "file": "book/12-projects-and-tools.md",
+    "title": "Chapter 12: Projects and tools",
+    "summary": "The command line, splitting a project into files, formatting, building for a website.",
+    "keywords": [
+      "import",
+      "build",
+      "check",
+      "fmt",
+      "run",
+      "project",
+      "cli",
+      "version"
+    ],
+    "words": 254
+  },
+  {
+    "id": "13-errors",
+    "file": "book/13-errors.md",
+    "title": "Chapter 13: Errors and debugging",
+    "summary": "How to read an error, a catalogue of common messages with causes and fixes.",
+    "keywords": [
+      "error",
+      "debug",
+      "hint",
+      "undefined name",
+      "type mismatch",
+      "runtime error",
+      "did you mean"
+    ],
+    "words": 437
+  },
+  {
+    "id": "14-limits-and-safety",
+    "file": "book/14-limits-and-safety.md",
+    "title": "Chapter 14: Limits and safety",
+    "summary": "What a FlexFoz program can never do, the resource limits, and the guarantees and non-guarantees.",
+    "keywords": [
+      "limits",
+      "security",
+      "sandbox",
+      "memory",
+      "steps",
+      "recursion",
+      "safety",
+      "xss"
+    ],
+    "words": 266
+  },
+  {
+    "id": "15-recipes",
+    "file": "book/15-recipes.md",
+    "title": "Chapter 15: Recipes and solved problems",
+    "summary": "Fifteen complete solutions: classic exercises, number theory, lists, records, text and tables.",
+    "keywords": [
+      "recipe",
+      "solution",
+      "fizzbuzz",
+      "prime",
+      "gcd",
+      "sort",
+      "collatz",
+      "invoice",
+      "leaderboard",
+      "pyramid"
+    ],
+    "words": 631
+  }
+]

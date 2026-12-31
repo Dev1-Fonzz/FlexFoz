@@ -1,0 +1,8 @@
+import "util/math.flx"
+
+scores = [72, 95, 88]
+best = 0
+for s in scores
+    best = max(best, s)
+print("Best: " + to_text(best))
+print(gcd(48, 18))

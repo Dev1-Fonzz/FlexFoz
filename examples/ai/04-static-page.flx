@@ -1,0 +1,15 @@
+# A static page: style blocks become CSS, page becomes HTML
+style
+    body: back #f4f6f8, text #1b1f24
+    card: padding 16, round 12, back #ffffff, border 1 solid #d0d7de
+    headline: size 28, bold, text #0c4ff5
+    note: size 14, text #57606a
+
+page "My site"
+    card
+        h1.headline "Welcome"
+        p.note "Built with FlexFoz."
+        ul
+            li "Readable source"
+            li "Standard HTML and CSS output"
+        a "Visit example.com", href: "https://example.com"

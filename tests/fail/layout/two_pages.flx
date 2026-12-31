@@ -1,0 +1,4 @@
+page "A"
+    h1 "a"
+page "B"
+    h1 "b"

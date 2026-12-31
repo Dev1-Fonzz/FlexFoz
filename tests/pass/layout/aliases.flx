@@ -1,0 +1,6 @@
+style
+    kotak: jarak-dalam 8, warna #0c4ff5, saiz fon 28
+
+page "A"
+    kotak
+        h1 "x"

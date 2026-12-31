@@ -1,0 +1,21 @@
+record Product
+    name: text
+    price: number
+    stock: number
+
+fn value(p: Product): number
+    return p.price * p.stock
+
+items = list Product
+push(items, Product("Laptop", 5500, 15))
+push(items, Product("Mouse", 80, 40))
+items[1].stock -= 5
+items[0].price = 5000
+total = 0
+for x in items
+    total += value(x)
+print(items[1].name, items[1].stock)
+print(total)
+p = items[0]
+p.stock = 1
+print(p.stock, items[0].stock)

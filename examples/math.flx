@@ -1,0 +1,5 @@
+a = 144
+b = 12
+print(a / b)
+print(7 * 8)
+print(100 - 9)

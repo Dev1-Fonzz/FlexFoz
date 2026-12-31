@@ -1,0 +1,10 @@
+## Check before you answer
+- No `{`, `}` or `;` outside text. No `:` at the end of a line. 4 spaces per level.
+- Every `if`, `else`, `while`, `for`, `fn`, `record` and element with children is followed by an indented block.
+- `else` and `else if` start a new line at the same indent as their `if`.
+- Text and numbers are different types: use `to_text(x)` or `"{x}"` to join them.
+- Every function you call is defined, with typed parameters.
+- Functions see `const` values only. Pass everything else as parameters.
+- Use `record` for grouped data and `list` for many values. No dictionaries, classes, try/catch, files or network.
+- A web page is one `page` with elements inside. Never print HTML as text.
+- When unsure, choose the simplest listed feature or ask the user.

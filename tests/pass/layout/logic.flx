@@ -1,0 +1,7 @@
+a = 3
+if a > 1 and a < 5
+    print("in")
+if a < 1 or a == 3
+    print("or")
+if not a == 4
+    print("not")

@@ -1,0 +1,146 @@
+[
+  {
+    "name": "to_text",
+    "signature": "to_text(value): text",
+    "desc": "Turn a number, text or bool into text.",
+    "ms": "Tukar nilai kepada teks.",
+    "since": "1.0",
+    "reserved": true
+  },
+  {
+    "name": "to_number",
+    "signature": "to_number(text): number",
+    "desc": "Read a number from text. Stops the program if invalid.",
+    "ms": "Baca nombor daripada teks.",
+    "since": "1.0",
+    "reserved": true
+  },
+  {
+    "name": "len",
+    "signature": "len(text or list): number",
+    "desc": "Number of characters in text, or items in a list.",
+    "ms": "Bilangan aksara dalam teks.",
+    "since": "1.0",
+    "reserved": true
+  },
+  {
+    "name": "sqrt",
+    "signature": "sqrt(number): number",
+    "desc": "Square root. Negative input stops the program.",
+    "ms": "Punca kuasa dua.",
+    "since": "1.0",
+    "reserved": true
+  },
+  {
+    "name": "floor",
+    "signature": "floor(number): number",
+    "desc": "Round down to a whole number.",
+    "ms": "Bulatkan ke bawah.",
+    "since": "1.0",
+    "reserved": true
+  },
+  {
+    "name": "abs",
+    "signature": "abs(number): number",
+    "desc": "Absolute value.",
+    "ms": "Nilai mutlak.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "round",
+    "signature": "round(number): number",
+    "desc": "Round to the nearest whole number.",
+    "ms": "Bulatkan.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "ceil",
+    "signature": "ceil(number): number",
+    "desc": "Round up.",
+    "ms": "Bulatkan ke atas.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "max",
+    "signature": "max(number, number): number",
+    "desc": "Larger of two numbers.",
+    "ms": "Nombor lebih besar.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "min",
+    "signature": "min(number, number): number",
+    "desc": "Smaller of two numbers.",
+    "ms": "Nombor lebih kecil.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "sum",
+    "signature": "sum(list number): number",
+    "desc": "Add all numbers in a list.",
+    "ms": "Jumlah semua nombor.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "range",
+    "signature": "range(number, number): list number",
+    "desc": "Whole numbers from a to b, inclusive.",
+    "ms": "Senarai nombor bulat.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "upper",
+    "signature": "upper(text): text",
+    "desc": "Upper case.",
+    "ms": "Huruf besar.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "lower",
+    "signature": "lower(text): text",
+    "desc": "Lower case.",
+    "ms": "Huruf kecil.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "trim",
+    "signature": "trim(text): text",
+    "desc": "Remove spaces at both ends.",
+    "ms": "Buang ruang di hujung.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "contains",
+    "signature": "contains(text, text): bool",
+    "desc": "True when the first text contains the second.",
+    "ms": "Teks mengandungi teks lain.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "split",
+    "signature": "split(text, text): list text",
+    "desc": "Split text at a separator.",
+    "ms": "Pecahkan teks.",
+    "since": "1.0",
+    "reserved": false
+  },
+  {
+    "name": "join",
+    "signature": "join(list text, text): text",
+    "desc": "Join a list with a separator.",
+    "ms": "Sambung senarai.",
+    "since": "1.0",
+    "reserved": false
+  }
+]

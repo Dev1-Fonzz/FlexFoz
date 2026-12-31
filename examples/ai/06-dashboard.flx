@@ -1,0 +1,22 @@
+# A dashboard: components are functions without a return type
+const RATE = 0.06
+
+style
+    body: back #0b1220
+    grid: row, gap 12
+    card: padding 14, round 12, back #111a2e, text #e6edf3
+
+fn kpi(label: text, value: number)
+    card
+        p label
+        h2 value
+
+sales = [120, 340, 560]
+total = sum(sales)
+
+page "Dashboard"
+    h1 "Sales"
+    grid
+        kpi("Total", total)
+        kpi("Tax", total * RATE)
+        kpi("Orders", len(sales))
